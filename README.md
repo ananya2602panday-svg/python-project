@@ -23,7 +23,7 @@ Installation and Setup
 Clone the Repository (if applicable):
 
 Bash
-git clone https://github.com/yourusername/rock-paper-scissors-python.git
+git clone https://github.com/anana2602panday/rock-paper-scissors-python.git
 cd rock-paper-scissors-python
 (Replace the URL with your actual repository link.)
 
